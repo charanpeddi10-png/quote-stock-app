@@ -2,6 +2,8 @@
 
 A quotation and stock app for building-material shops (tiles, electrical, hardware). It runs in the browser on a phone or laptop, with no login and no server.
 
+**Live app:** https://charanpeddi10-png.github.io/quote-stock-app/
+
 ## What it does
 
 - Makes a GST quotation with per-item discounts, delivery and round-off
